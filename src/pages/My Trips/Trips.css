@@ -1,0 +1,561 @@
+
+.my-trips-page {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.my-trips-hero {
+  padding: 95px 20px 85px;
+  text-align: center;
+  background: #183c32;
+  color: #ffffff;
+}
+
+.my-trips-hero > span,
+.my-trips-label {
+  color: #c5a46d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.my-trips-hero h1 {
+  margin: 22px 0 16px;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.2;
+}
+
+.my-trips-hero h1 em {
+  color: #d8b77f;
+}
+
+.my-trips-hero p {
+  max-width: 550px;
+  margin: 0 auto 28px;
+  color: #e0e8e3;
+}
+
+.my-trips-primary-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  background: #c5a46d;
+  color: #183c32;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.my-trips-primary-btn:hover {
+  background: #dfc18e;
+  transform: translateY(-2px);
+}
+
+.my-trips-container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 25px 85px;
+}
+
+.my-trips-heading {
+  margin-bottom: 35px;
+}
+
+.my-trips-heading h2 {
+  color: var(--color-primary);
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.my-trips-heading p {
+  color: var(--color-muted);
+}
+
+.empty-trips {
+  padding: 65px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.empty-trips-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.empty-trips h3 {
+  color: var(--color-primary);
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.empty-trips p {
+  color: var(--color-muted);
+  max-width: 450px;
+  margin: 0 auto 25px;
+}
+
+.saved-trips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.saved-trip-card {
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.saved-trip-top {
+  padding: 18px 22px;
+  background: #e7eee7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.saved-trip-tag {
+  color: #183c32;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.delete-trip-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #a33c36;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.saved-trip-content {
+  padding: 24px;
+}
+
+.saved-trip-content h3 {
+  color: var(--color-primary);
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.saved-trip-content p {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.saved-trip-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.saved-trip-info span {
+  padding: 7px 11px;
+  background: #f2f4ef;
+  color: #183c32;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.saved-trip-interest {
+  margin-bottom: 10px;
+}
+
+.saved-trip-date {
+  font-size: 12px !important;
+}
+
+.saved-trip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.saved-trip-actions button {
+  border: none;
+  padding: 11px 16px;
+  background: #183c32;
+  color: #ffffff;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saved-trip-actions .view-details-btn {
+  background: #e8eee8;
+  color: #183c32;
+}
+
+.saved-trip-details {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f7f8f5;
+  border-radius: 10px;
+  display: grid;
+  gap: 9px;
+}
+
+.saved-trip-details p {
+  overflow-wrap: anywhere;
+}
+
+.saved-trip-details strong {
+  color: #183c32;
+}
+
+@media (max-width: 700px) {
+  .saved-trips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-trips-hero {
+    padding: 75px 20px;
+  }
+
+  .my-trips-container {
+    padding: 45px 18px;
+  }
+}
+
+/* ================================
+   DELETE TRIP CONFIRMATION MODAL
+================================ */
+
+.delete-confirm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(15, 25, 22, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: deleteOverlayFade 0.25s ease;
+}
+
+.delete-confirm-modal {
+  width: 100%;
+  max-width: 430px;
+  padding: 38px 32px 32px;
+  text-align: center;
+  background: #fffdf9;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+  animation: deleteModalEnter 0.3s ease;
+}
+
+.delete-confirm-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  background: #fff0ed;
+  color: #d94c3d;
+  font-size: 32px;
+  font-weight: 700;
+  border: 1px solid #ffd8d1;
+}
+
+.delete-confirm-modal h2 {
+  margin: 0 0 12px;
+  color: #203b32;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.delete-confirm-modal p {
+  margin: 0 auto;
+  max-width: 330px;
+  color: #777e78;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.delete-confirm-modal p strong {
+  color: #344b40;
+  font-weight: 700;
+}
+
+.delete-confirm-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.delete-confirm-actions button {
+  flex: 1;
+  min-height: 48px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cancel-delete-btn {
+  color: #344b40;
+  background: #f0f2ed;
+  border: 1px solid #e0e5dd;
+}
+
+.cancel-delete-btn:hover {
+  background: #e4e9e1;
+  transform: translateY(-2px);
+}
+
+.confirm-delete-btn {
+  color: #ffffff;
+  background: #d94c3d;
+  border: 1px solid #d94c3d;
+}
+
+.confirm-delete-btn:hover {
+  background: #bd382d;
+  border-color: #bd382d;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(217, 76, 61, 0.2);
+}
+
+/* Popup animations */
+
+@keyframes deleteOverlayFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes deleteModalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+  .delete-confirm-modal {
+    padding: 30px 20px 24px;
+    border-radius: 20px;
+  }
+
+  .delete-confirm-modal h2 {
+    font-size: 23px;
+  }
+
+  .delete-confirm-actions {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  .delete-confirm-actions button {
+    width: 100%;
+  }
+}
+
+
+/* ================================
+   MY TRIPS SEARCH AND SORT
+================================ */
+
+.trips-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 30px 0 12px;
+}
+
+.trips-search-box {
+  flex: 1;
+  min-width: 220px;
+  max-width: 570px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 17px;
+  background: #fffdf9;
+  border: 1px solid #e5e8df;
+  border-radius: 14px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.trips-search-box:focus-within {
+  border-color: #6d927b;
+  box-shadow: 0 0 0 4px rgba(109, 146, 123, 0.1);
+}
+
+.trips-search-icon {
+  color: #708477;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.trips-search-box input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  color: #263c32;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.trips-search-box input::placeholder {
+  color: #a1aaa1;
+}
+
+.clear-trip-search {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  color: #66766b;
+  background: #edf1eb;
+  border: none;
+  border-radius: 50%;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.trips-sort-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.trips-sort-box label {
+  color: #65756a;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.trips-sort-box select {
+  min-height: 52px;
+  min-width: 190px;
+  padding: 0 35px 0 14px;
+  color: #30483a;
+  background: #fffdf9;
+  border: 1px solid #e5e8df;
+  border-radius: 13px;
+  outline: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.trips-sort-box select:focus {
+  border-color: #6d927b;
+  box-shadow: 0 0 0 4px rgba(109, 146, 123, 0.1);
+}
+
+.trip-search-count {
+  margin: 12px 0 22px;
+  color: #8a958c;
+  font-size: 13px;
+}
+
+.no-trips-found {
+  padding: 65px 20px;
+  text-align: center;
+  background: #fffdf9;
+  border: 1px solid #edf0e9;
+  border-radius: 20px;
+}
+
+.no-trips-found > div {
+  margin-bottom: 15px;
+  color: #819486;
+  font-size: 48px;
+}
+
+.no-trips-found h3 {
+  margin: 0 0 10px;
+  color: #294436;
+  font-size: 23px;
+}
+
+.no-trips-found p {
+  margin: 0 0 22px;
+  color: #879087;
+  font-size: 14px;
+}
+
+.no-trips-found button {
+  padding: 12px 23px;
+  color: #fff;
+  background: #345b46;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.no-trips-found button:hover {
+  background: #244331;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .trips-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .trips-search-box {
+    max-width: none;
+    width: 100%;
+  }
+
+  .trips-sort-box {
+    justify-content: space-between;
+  }
+
+  .trips-sort-box select {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .trips-sort-box {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .trips-sort-box select {
+    width: 100%;
+  }
+}

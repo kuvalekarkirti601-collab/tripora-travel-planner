@@ -1,0 +1,103 @@
+
+.my-travel-space {
+  min-height: 100vh;
+  background: #f8f8f4;
+  color: #17251f;
+}
+
+.travel-space-hero {
+  min-height: 390px;
+  padding: 100px 20px 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(135deg, #173c30, #315d49);
+  color: white;
+}
+
+.travel-space-hero > span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: #d9c28d;
+}
+
+.travel-space-hero h1 {
+  margin: 20px 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 500;
+}
+
+.travel-space-hero h1 em {
+  color: #d9c28d;
+  font-weight: 400;
+}
+
+.travel-space-hero > p {
+  max-width: 540px;
+  color: #e0e9e2;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.travel-space-tabs {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+  padding: 7px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50px;
+  background: rgba(255,255,255,0.08);
+}
+
+.travel-space-tabs button {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 40px;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.travel-space-tabs button:hover {
+  background: rgba(255,255,255,0.13);
+}
+
+.travel-space-tabs button.active {
+  background: #d9c28d;
+  color: #173c30;
+}
+
+.travel-space-content {
+  min-height: 500px;
+}
+
+.travel-space-content > main {
+  background: transparent;
+}
+
+@media (max-width: 600px) {
+  .travel-space-hero {
+    min-height: 350px;
+    padding: 85px 18px 35px;
+  }
+
+  .travel-space-tabs {
+    width: 100%;
+    max-width: 340px;
+    gap: 5px;
+  }
+
+  .travel-space-tabs button {
+    flex: 1;
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+}

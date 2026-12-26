@@ -1,0 +1,133 @@
+
+.profile-page {
+  min-height: 85vh;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7f3;
+  font-family: Arial, sans-serif;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 45px;
+  text-align: center;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 15px 45px rgba(20, 50, 35, 0.09);
+}
+
+.profile-avatar {
+  width: 95px;
+  height: 95px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #dcece2;
+  color: #245b3e;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.profile-label {
+  color: #648b70;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.profile-card h1 {
+  margin: 12px 0;
+  color: #193b2a;
+  font-size: 34px;
+}
+
+.profile-description {
+  color: #78827b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.profile-details {
+  margin: 30px 0;
+  padding: 20px;
+  text-align: left;
+  background: #f7f9f6;
+  border-radius: 15px;
+}
+
+.profile-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6ebe6;
+  overflow-wrap: anywhere;
+}
+
+.profile-detail:last-child {
+  border-bottom: none;
+}
+
+.profile-detail span {
+  color: #879188;
+  font-size: 12px;
+}
+
+.profile-detail strong {
+  color: #263d30;
+  font-size: 15px;
+}
+
+.profile-plan-button,
+.profile-logout-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profile-plan-button {
+  color: white;
+  background: #285b40;
+}
+
+.profile-plan-button:hover {
+  background: #193e2b;
+  transform: translateY(-2px);
+}
+
+.profile-logout-button {
+  color: #a34b43;
+  background: #fff1ef;
+}
+
+.profile-logout-button:hover {
+  background: #ffe2de;
+}
+
+.profile-footer {
+  margin-top: 25px;
+  color: #9aa49c;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 30px 22px;
+  }
+
+  .profile-card h1 {
+    font-size: 28px;
+  }
+}

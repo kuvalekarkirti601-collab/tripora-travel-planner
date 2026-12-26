@@ -1,0 +1,799 @@
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Navigation container */
+.navbar {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 22px clamp(24px, 6vw, 88px);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background: #f8f7f2;
+}
+
+/* Brand logo */
+.logo {
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -1.5px;
+  color: #183b32;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #c49a63;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav-links a {
+  color: #52665e;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #c49a63;
+}
+
+/* Plan your trip button */
+.nav-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 13px 23px;
+  border-radius: 50px;
+
+  background: #183b32;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.nav-button:hover {
+  background: #315b4d;
+  transform: translateY(-2px);
+}
+
+/* Main content layout reset */
+.app main {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  text-align: left;
+  background: #f8f7f2;
+  color: #183b32;
+}
+
+/* Mobile navigation */
+@media (max-width: 650px) {
+  .navbar {
+    padding: 18px 22px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    grid-column: 1 / -1;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .nav-button {
+    padding: 11px 16px;
+    font-size: 12px;
+  }
+}
+
+/* ==================================
+   TRIPORA - HERO SECTION
+================================== */
+
+.hero {
+  min-height: 650px;
+  padding: 100px 24px 90px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 40%,
+      rgba(220, 232, 220, 0.7),
+      transparent 65%
+    ),
+    #f8f7f2;
+}
+
+/* Small introduction text */
+.eyebrow {
+  color: #9a7950;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+/* Main heading */
+.hero h1 {
+  max-width: 950px;
+  margin-bottom: 25px;
+
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -3px;
+
+  color: #183b32;
+}
+
+/* Highlighted heading */
+.hero h1 span {
+  color: #789487;
+}
+
+/* Description */
+.hero-description {
+  max-width: 650px;
+  margin-bottom: 30px;
+
+  color: #64776e;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Main CTA */
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 16px 30px;
+  border-radius: 50px;
+
+  background: #183b32;
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+}
+
+.hero-button:hover {
+  background: #315b4d;
+  transform: translateY(-3px);
+}
+
+/* Supporting text */
+.hero-note {
+  margin-top: 28px;
+  color: #87968d;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 650px) {
+  .hero {
+    min-height: 570px;
+    padding: 75px 22px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+}
+
+/* ==================================
+   TRIPORA - INTRO SECTION
+================================== */
+
+.intro {
+  width: 100%;
+  padding: 100px 24px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.intro h2 {
+  max-width: 750px;
+  margin: 0 auto 20px;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 650;
+  letter-spacing: -1px;
+  color: #183b32;
+}
+
+.intro p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #687a70;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ==================================
+   TRIPORA - PLAN SECTION
+================================== */
+
+.plan-section {
+  width: 100%;
+  padding: 100px 24px;
+  text-align: center;
+  background: #183b32;
+}
+
+.plan-section .eyebrow {
+  color: #d5b486;
+}
+
+.plan-section h2 {
+  max-width: 750px;
+  margin: 0 auto 22px;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 650;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.plan-section p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #dce7e0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ==================================
+   TRIPORA - FOOTER
+================================== */
+
+footer {
+  width: 100%;
+  padding: 30px 24px;
+  text-align: center;
+  background: #f8f7f2;
+  border-top: 1px solid #e7e5dc;
+}
+
+footer p {
+  color: #687a70;
+  font-size: 13px;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 650px) {
+  .intro,
+  .plan-section {
+    padding: 70px 22px;
+  }
+
+  .intro p:last-child,
+  .plan-section p:last-child {
+    font-size: 14px;
+  }
+}
+
+
+/* ==================================
+   TRIPORA - EXPLORE DESTINATIONS
+================================== */
+
+.explore-section {
+  width: 100%;
+  padding: 100px clamp(22px, 7vw, 100px);
+  background: #f8f7f2;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-heading .eyebrow {
+  color: #a17c4f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  color: #183b32;
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -1.5px;
+  margin-bottom: 16px;
+}
+
+.section-heading > p:last-child {
+  color: #687a70;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.destination-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e9e7df;
+  border-radius: 16px;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(24, 59, 50, 0.10);
+}
+
+.destination-visual {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.visual-coast {
+  background: linear-gradient(135deg, #347e82, #9bc5b8);
+}
+
+.visual-hills {
+  background: linear-gradient(135deg, #365c45, #a4b88b);
+}
+
+.visual-fort {
+  background: linear-gradient(135deg, #8b6548, #c9a779);
+}
+
+.visual-beach {
+  background: linear-gradient(135deg, #527b91, #d3b98b);
+}
+
+.destination-info {
+  padding: 23px;
+}
+
+.destination-info h3 {
+  color: #183b32;
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.destination-info p {
+  color: #75847c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* ==================================
+   TRIPORA - EVENTS & FESTIVALS
+================================== */
+
+.events-section {
+  width: 100%;
+  padding: 100px clamp(22px, 7vw, 100px);
+  background: #ffffff;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.event-card {
+  min-height: 230px;
+  padding: 30px;
+  border: 1px solid #e7e5dc;
+  border-radius: 16px;
+  background: #f8f7f2;
+
+  transition: transform 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  border-color: #c49a63;
+}
+
+.event-number {
+  display: inline-block;
+  margin-bottom: 35px;
+  color: #b28b5c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.event-card h3 {
+  color: #183b32;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.event-card p {
+  color: #75847c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.event-note {
+  margin-top: 30px;
+  text-align: center;
+  color: #89958d;
+  font-size: 13px;
+}
+
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 950px) {
+  .destination-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .events-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .explore-section,
+  .events-section {
+    padding: 70px 20px;
+  }
+
+  .destination-grid,
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-visual {
+    min-height: 190px;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+}
+
+.destination-search {
+  max-width: 480px;
+  margin: 0 auto 35px;
+}
+
+.destination-search input {
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid #e7e5dc;
+  border-radius: 50px;
+  outline: none;
+  background: #ffffff;
+  color: #183b32;
+  font-size: 15px;
+}
+
+.destination-search input:focus {
+  border-color: #527568;
+  box-shadow: 0 0 0 3px rgba(82, 117, 104, 0.12);
+}
+
+/* Destination Details Button */
+
+.details-button {
+  margin-top: 18px;
+  padding: 11px 20px;
+  border: 1px solid #183b32;
+  border-radius: 30px;
+  background: transparent;
+  color: #183b32;
+  cursor: pointer;
+}
+
+.details-button:hover {
+  background: #183b32;
+  color: #ffffff;
+}
+
+/* Popup Background */
+
+.destination-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* Popup Box */
+
+.destination-modal {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+
+  padding: 35px;
+  border-radius: 20px;
+  background: #f8f7f2;
+  color: #183b32;
+}
+
+/* Close Button */
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+
+  background: #e7e5dc;
+  color: #183b32;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.destination-modal h2 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.modal-location {
+  margin-bottom: 20px;
+  color: #687a70;
+}
+
+.modal-visual {
+  min-height: 170px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+}
+
+.destination-modal h3 {
+  margin-bottom: 10px;
+}
+
+.modal-description,
+.modal-category {
+  margin-bottom: 12px;
+  color: #687a70;
+  line-height: 1.7;
+}
+
+.modal-done-button {
+  margin-top: 15px;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 30px;
+  background: #183b32;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .destination-modal {
+    padding: 28px 22px;
+  }
+}
+
+
+/* ==================================
+   TRIPORA - EVENTS MODULE DESIGN
+================================== */
+
+.events-section {
+  background: #ffffff;
+}
+
+/* Event card layout */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.event-card {
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+
+  border: 1px solid #e7e5dc;
+  border-radius: 18px;
+  background: #f8f7f2;
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(24, 59, 50, 0.10);
+}
+
+/* Event visual areas */
+
+.event-visual {
+  min-height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.event-jatra {
+  background: linear-gradient(135deg, #76523f, #c49a63);
+}
+
+.event-food {
+  background: linear-gradient(135deg, #a65d36, #e2b77c);
+}
+
+.event-culture {
+  background: linear-gradient(135deg, #3e6555, #92ad86);
+}
+
+.event-festival {
+  background: linear-gradient(135deg, #74506c, #c18a9b);
+}
+
+/* Event card content */
+
+.event-card-content {
+  padding: 25px;
+}
+
+.event-number {
+  display: inline-block;
+  margin-bottom: 16px;
+
+  color: #a17c4f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.event-card-content h3 {
+  margin-bottom: 10px;
+  color: #183b32;
+  font-size: 21px;
+}
+
+.event-card-content p {
+  margin-bottom: 10px;
+  color: #687a70;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.events-section .event-note {
+  margin-top: 30px;
+  line-height: 1.6;
+}
+
+/* Responsive event layout */
+
+@media (max-width: 950px) {
+  .events-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-visual {
+    min-height: 165px;
+  }
+
+  .event-card-content {
+    padding: 22px;
+  }
+}
+/* EVENTS DISTRICT FILTER */
+
+.event-district-filter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 0 auto 25px;
+  flex-wrap: wrap;
+}
+
+.event-district-filter label {
+  color: #52665e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.event-district-filter select {
+  min-width: 190px;
+  padding: 12px 16px;
+  border: 1px solid #e7e5dc;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #183b32;
+  font-size: 14px;
+  cursor: pointer;
+}

@@ -1,0 +1,790 @@
+
+/* =====================================
+   TRIPORA - PREMIUM TRIP PLANNER
+===================================== */
+
+.planner-page {
+  min-height: 100vh;
+  padding-bottom: 80px;
+  background: #f7f8f4;
+  color: #193b2a;
+  font-family: Arial, sans-serif;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.planner-hero {
+  min-height: 390px;
+  padding: 110px 20px 75px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  background:
+    linear-gradient(rgba(15, 43, 31, 0.78), rgba(15, 43, 31, 0.82)),
+    url("https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1800")
+      center/cover no-repeat;
+}
+
+.planner-tag {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #d9ae68;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.planner-hero h1 {
+  max-width: 850px;
+  margin: 0 0 18px;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.planner-hero > p {
+  max-width: 600px;
+  margin: 0;
+  color: #e4eae5;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.planner-hero .planner-note {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+/* =====================================
+   FORM SECTION
+===================================== */
+
+.planner-form-section {
+  width: min(100% - 40px, 950px);
+  margin: -35px auto 0;
+  position: relative;
+  z-index: 2;
+}
+
+.planner-form {
+  padding: 48px 55px;
+  background: #ffffff;
+  border: 1px solid #e8ede7;
+  border-radius: 22px;
+  box-shadow: 0 18px 55px rgba(26, 57, 39, 0.09);
+}
+
+/* FORM HEADINGS */
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.form-heading > span {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #e8f0e9;
+  color: #285b40;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.form-heading h2 {
+  margin: 0 0 7px;
+  color: #193b2a;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.form-heading p {
+  margin: 0;
+  color: #89958c;
+  font-size: 13px;
+}
+
+/* INPUT FIELDS */
+
+.planner-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.planner-field > label {
+  color: #344d3c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.planner-field input[type="text"],
+.planner-field input[type="number"],
+.planner-field select {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 16px;
+  border: 1px solid #e0e7df;
+  border-radius: 10px;
+  outline: none;
+  background: #fafbf9;
+  color: #294331;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.planner-field input::placeholder {
+  color: #a4ada5;
+}
+
+.planner-field input:focus,
+.planner-field select:focus {
+  border-color: #4b795a;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(75, 121, 90, 0.10);
+}
+
+/* TWO COLUMN ROW */
+
+.planner-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.planner-row .planner-field {
+  min-width: 0;
+}
+
+/* SECTION DIVIDER */
+
+.planner-divider {
+  height: 1px;
+  margin: 42px 0;
+  background: #e8ede7;
+}
+
+/* =====================================
+   AMENITIES
+===================================== */
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.amenity-option {
+  min-height: 48px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e3eae2;
+  border-radius: 10px;
+  background: #fafbf9;
+  color: #526456;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.amenity-option:hover {
+  border-color: #8aa994;
+  background: #f0f5ef;
+}
+
+.amenity-option:has(input:checked) {
+  border-color: #3d704d;
+  background: #eaf2e9;
+  color: #285b40;
+}
+
+.amenity-option input {
+  width: 16px;
+  height: 16px;
+  accent-color: #285b40;
+  cursor: pointer;
+}
+
+/* =====================================
+   ADVENTURE SELECTION
+===================================== */
+
+.adventure-selection {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.planner-form .adventure-selection > label {
+  display: block;
+  width: 100%;
+  color: #344d3c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.adventure-hint {
+  display: block;
+  width: 100%;
+  margin: 8px 0 20px;
+  color: #7d897f;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ADVENTURE GRID */
+
+.planner-page .planner-form .planner-adventure-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  gap: 18px;
+  width: 100%;
+  margin-top: 5px;
+}
+
+/* ADVENTURE CARD */
+
+.planner-page .planner-form .planner-adventure-card {
+  position: relative;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 215px;
+  margin: 0;
+  padding: 22px;
+  gap: 10px;
+  border: 1px solid #e4ebe3;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #193b2a;
+  text-align: left;
+  font-weight: 400;
+  cursor: pointer;
+  transition: transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.planner-adventure-card:hover {
+  transform: translateY(-5px);
+  border-color: #d9ae68;
+  box-shadow: 0 12px 28px rgba(25, 59, 42, 0.10);
+}
+
+.planner-adventure-card.selected {
+  border: 2px solid #d9a85b;
+  background: #fbf7ef;
+  box-shadow: 0 9px 24px rgba(217, 168, 91, 0.14);
+}
+
+/* ADVENTURE CHECKBOX */
+
+.planner-page .planner-form .planner-adventure-card input[type="checkbox"] {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  accent-color: #285b40;
+  cursor: pointer;
+}
+
+/* ADVENTURE CONTENT */
+
+.planner-page .planner-form .planner-adventure-card > span {
+  display: block !important;
+  width: 100%;
+  flex: 0 0 auto;
+  white-space: normal;
+}
+
+.planner-adventure-icon {
+  font-size: 32px;
+  line-height: 1.3;
+}
+
+.planner-adventure-name {
+  color: #193b2a;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.planner-adventure-category {
+  color: #a77b36;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.planner-adventure-description {
+  color: #7d897f;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.planner-adventure-check {
+  margin-top: auto;
+  padding-top: 5px;
+  color: #a77b36;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.planner-submit {
+  width: 100%;
+  min-height: 56px;
+  margin-top: 12px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #285b40;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.planner-submit:hover {
+  background: #193e2b;
+  box-shadow: 0 9px 22px rgba(40, 91, 64, 0.18);
+  transform: translateY(-2px);
+}
+
+.planner-note {
+  margin: 20px 0 0;
+  color: #929c93;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* =====================================
+   RECOMMENDATIONS SECTION
+===================================== */
+
+.recommendations-section {
+  max-width: 1150px;
+  margin: 85px auto 0;
+  padding: 0 25px;
+}
+
+.recommendations-heading {
+  max-width: 650px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.recommendations-heading h2 {
+  margin: 0 0 14px;
+  color: #193b2a;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+}
+
+.recommendations-heading p {
+  color: #7e8b81;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* TRIP SUMMARY */
+
+.trip-summary {
+  margin-bottom: 40px;
+  padding: 30px;
+  border: 1px solid #e3eae2;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(26, 57, 39, 0.04);
+}
+
+.trip-summary h3 {
+  margin: 0 0 22px;
+  color: #285b40;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+.trip-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 25px;
+}
+
+.trip-summary-grid p {
+  margin: 0;
+  color: #748176;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.trip-summary-grid strong {
+  color: #344d3c;
+}
+
+.trip-summary-grid .summary-full {
+  grid-column: 1 / -1;
+}
+
+/* DESTINATION CARDS */
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.recommendation-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  border: 1px solid #e4ebe3;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(26, 57, 39, 0.04);
+  transition: all 0.3s ease;
+}
+
+.recommendation-card:hover {
+  border-color: #b5cbb9;
+  box-shadow: 0 14px 32px rgba(26, 57, 39, 0.09);
+  transform: translateY(-5px);
+}
+
+.recommendation-number {
+  align-self: flex-start;
+  margin-bottom: 17px;
+  padding: 7px 13px;
+  border-radius: 30px;
+  background: #eaf2e9;
+  color: #3b704d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.recommendation-content h3 {
+  margin: 0 0 12px;
+  color: #193b2a;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.recommendation-content p {
+  min-height: 48px;
+  margin: 0 0 18px;
+  color: #7d897f;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.recommendation-content a {
+  color: #3b704d;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.recommendation-content a:hover {
+  color: #bd8d45;
+}
+
+/* NO RECOMMENDATIONS */
+
+.no-recommendations {
+  grid-column: 1 / -1;
+  padding: 35px;
+  border: 1px solid #e4ebe3;
+  border-radius: 15px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.no-recommendations h3 {
+  color: #285b40;
+}
+
+.no-recommendations p {
+  color: #7d897f;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   GENERATE ITINERARY
+===================================== */
+
+.generate-itinerary-section {
+  max-width: 850px;
+  margin: 55px auto 30px;
+  padding: 42px 30px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e3eae2;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(20, 50, 35, 0.06);
+}
+
+.generate-itinerary-section h3 {
+  color: #193b2a;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.generate-itinerary-section p {
+  max-width: 550px;
+  margin: 0 auto 22px;
+  color: #7d897f;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.generate-itinerary-button {
+  width: auto;
+  min-width: 260px;
+  padding: 16px 28px;
+}
+
+/* DISCLAIMER */
+
+.recommendation-disclaimer {
+  max-width: 750px;
+  margin: 30px auto 0;
+  color: #929c93;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+  .planner-hero {
+    min-height: 340px;
+    padding: 95px 22px 65px;
+  }
+
+  .planner-form-section {
+    width: calc(100% - 28px);
+    margin-top: -25px;
+  }
+
+  .planner-form {
+    padding: 35px 25px;
+  }
+
+  .form-heading h2 {
+    font-size: 22px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recommendations-section {
+    margin-top: 65px;
+    padding: 0 18px;
+  }
+
+  .recommendations-grid {
+    gap: 15px;
+  }
+
+  .planner-page .planner-form .planner-adventure-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .planner-page .planner-form .planner-adventure-card {
+    min-height: 195px;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 550px) {
+  .planner-hero {
+    min-height: 320px;
+    padding: 90px 18px 55px;
+  }
+
+  .planner-hero h1 {
+    font-size: 35px;
+  }
+
+  .planner-hero > p {
+    font-size: 14px;
+  }
+
+  .planner-form {
+    padding: 28px 20px;
+    border-radius: 17px;
+  }
+
+  .planner-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-heading {
+    gap: 13px;
+    margin-bottom: 25px;
+  }
+
+  .form-heading > span {
+    width: 42px;
+    height: 42px;
+  }
+
+  .form-heading h2 {
+    font-size: 20px;
+  }
+
+  .planner-divider {
+    margin: 30px 0;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .amenity-option {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .trip-summary {
+    padding: 22px 18px;
+  }
+
+  .trip-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .trip-summary-grid .summary-full {
+    grid-column: auto;
+  }
+
+  .recommendations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-card {
+    padding: 22px;
+  }
+
+  .generate-itinerary-section {
+    padding: 32px 20px;
+  }
+
+  .generate-itinerary-section h3 {
+    font-size: 24px;
+  }
+
+  .generate-itinerary-button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .planner-page .planner-form .planner-adventure-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .planner-page .planner-form .planner-adventure-card {
+    min-height: 180px;
+  }
+}
+.planner-result-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.planner-action-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 190px;
+  padding: 14px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.planner-action-btn.secondary {
+  background: #ffffff;
+  color: #193b2a;
+  border: 1px solid #193b2a;
+}
+
+.planner-action-btn.primary {
+  background: #193b2a;
+  color: #ffffff;
+  border: 1px solid #193b2a;
+}
+
+.planner-action-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(25, 59, 42, 0.15);
+}
+
+@media (max-width: 550px) {
+  .planner-result-actions {
+    flex-direction: column;
+  }
+
+  .planner-action-btn {
+    width: 100%;
+  }
+}

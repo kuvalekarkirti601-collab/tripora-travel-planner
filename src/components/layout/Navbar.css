@@ -1,0 +1,138 @@
+
+.tripora-navbar {
+  width: 100%;
+  min-height: 78px;
+  padding: 16px 5%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  border-bottom: 1px solid var(--color-border);
+  position: relative;
+  z-index: 100;
+}
+
+/* HOME PAGE NAVBAR */
+
+.tripora-navbar-home {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar-logo {
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.tripora-navbar-home .navbar-logo {
+  color: #ffffff;
+}
+
+.navbar-logo span {
+  color: var(--color-secondary);
+}
+
+/* NAVIGATION LINKS */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar-links a {
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.tripora-navbar-home .navbar-links a {
+  color: #ffffff;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: var(--color-secondary);
+}
+
+/* CTA BUTTON */
+
+.navbar-cta {
+  flex-shrink: 0;
+  background: var(--color-primary);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.tripora-navbar-home .navbar-cta {
+  background: #d9a85b;
+  color: #17251f;
+}
+
+.navbar-cta:hover {
+  background: #285747;
+  transform: translateY(-2px);
+}
+
+.tripora-navbar-home .navbar-cta:hover {
+  background: #e5bd7d;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+  .tripora-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 16px 3%;
+  }
+
+  .navbar-links {
+    gap: 18px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .tripora-navbar {
+    gap: 16px;
+    padding: 15px 18px;
+  }
+
+  .navbar-logo {
+    font-size: 27px;
+  }
+
+  .navbar-links {
+    width: 100%;
+    gap: 14px 20px;
+    flex-wrap: wrap;
+    order: 3;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+
+  .navbar-cta {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+}
